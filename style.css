@@ -1,0 +1,93 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #10172a, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    width: 90%;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #243b55;
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 12px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 22px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #243b55;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #141e30;
+}
+
+h3 {
+    margin-top: 22px;
+    color: #16803c;
+}
+
+.strength-meter {
+    width: 100%;
+    height: 10px;
+    background: #ddd;
+    border-radius: 10px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+#strengthBar {
+    width: 0%;
+    height: 100%;
+    background: red;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+#suggestions {
+    margin-top: 15px;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+}
